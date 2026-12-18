@@ -114,6 +114,9 @@ defmodule Samly.Helper do
       {:ok, xml}
     rescue
       error -> {:error, {:invalid_response, "#{inspect(error)}"}}
+    catch
+      # xmerl exits on XML it can't parse or refuses to parse.
+      :exit, _reason -> {:error, {:invalid_response, "malformed XML"}}
     end
   end
 end

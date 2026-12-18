@@ -1,7 +1,7 @@
 defmodule Samly.Mixfile do
   use Mix.Project
 
-  @version "1.0.0"
+  @version "1.4.0"
   @description "SAML Single-Sign-On Authentication for Plug/Phoenix Applications"
   @source_url "https://github.com/blockit/samly"
 
@@ -29,7 +29,7 @@ defmodule Samly.Mixfile do
   defp deps() do
     [
       {:plug, "~> 1.6"},
-      {:esaml, "~> 4.2"},
+      {:esaml, "~> 4.3"},
       {:sweet_xml, "~> 0.7.5"},
       {:ex_doc, "~> 0.38.2", only: :dev, runtime: false},
       {:inch_ex, "~> 2.0.0", only: [:dev, :test]},
